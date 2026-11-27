@@ -2356,6 +2356,45 @@
   </div>
 </section>
 
+<!-- ─── Founder's Vision & Inspiration Section ─── -->
+<section class="founder-section" style="padding: 70px 0 50px; background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%); text-align: center; border-bottom: 1px solid #f1f5f9;">
+  <div class="container" style="max-width: 960px; margin: 0 auto; padding: 0 20px;">
+    
+    <!-- Above the Image: CareerGyan's Founder -->
+    <div style="margin-bottom: 24px;">
+      <div class="section-label" style="background: rgba(245, 158, 11, 0.12); color: #b45309; border: 1px solid rgba(245, 158, 11, 0.25);">
+        <i class="fa-solid fa-award"></i> Leadership & Inspiration
+      </div>
+      <h2 class="section-title" style="margin-bottom: 8px;">
+        CareerGyan's Founder
+      </h2>
+    </div>
+
+    <!-- Founder Image Card -->
+    <div style="position: relative; display: inline-block; width: 100%; max-width: 860px; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(226, 232, 240, 0.8); background: #0f172a;">
+      <img src="{{ asset('images/founder.jpg') }}" 
+           alt="CareerGyan's Founder with Hon'ble Prime Minister Narendra Modi" 
+           style="width: 100%; height: auto; display: block; object-fit: cover; transition: transform 0.4s ease;"
+           onmouseover="this.style.transform='scale(1.015)'"
+           onmouseout="this.style.transform='scale(1)'">
+    </div>
+
+    <!-- Below the Image: Quote by PM Modi -->
+    <div style="margin-top: 28px; max-width: 780px; margin-left: auto; margin-right: auto; padding: 24px 28px; background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.06); position: relative;">
+      <div style="font-size: 30px; line-height: 1; color: #f59e0b; margin-bottom: 8px; opacity: 0.85;">
+        <i class="fa-solid fa-quote-left"></i>
+      </div>
+      <blockquote style="font-family: 'Sora', sans-serif; font-size: clamp(17px, 2.2vw, 22px); font-weight: 700; color: #0f172a; line-height: 1.55; margin: 0 0 12px; font-style: normal;">
+        &ldquo;Why should our youth become job seekers? They should become job creators.&rdquo;
+      </blockquote>
+      <div style="display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 700; color: #b45309; text-transform: uppercase; letter-spacing: 0.8px;">
+        <i class="fa-solid fa-certificate" style="color: #f59e0b;"></i> Quoted by PM Modi
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- ─── Why Choose CareerGyan Section (USPs) ─── -->
 <section class="usp-section">
   <div class="container">
