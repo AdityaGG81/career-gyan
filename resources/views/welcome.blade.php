@@ -2372,8 +2372,8 @@
 
     <!-- Founder Image Card -->
     <div style="position: relative; display: inline-block; width: 100%; max-width: 860px; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(226, 232, 240, 0.8); background: #0f172a;">
-      <img src="{{ asset('images/founder.jpg') }}" 
-           alt="CareerGyan's Founder with Hon'ble Prime Minister Narendra Modi" 
+      <img src="{{ asset('images/founder.jpg') }}?v=2" 
+           alt="CareerGyan's Founder Dnyaneshwar Kakad with Hon'ble Prime Minister Narendra Modi" 
            style="width: 100%; height: auto; display: block; object-fit: cover; transition: transform 0.4s ease;"
            onmouseover="this.style.transform='scale(1.015)'"
            onmouseout="this.style.transform='scale(1)'">
