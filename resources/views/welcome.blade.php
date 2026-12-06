@@ -2,6 +2,10 @@
 
 @section('title', 'CareerGyan | INDIAN INSTITUTE OF CAREER MANAGEMENT')
 
+@section('meta')
+<meta name="mitgo-verification" content="790f4e6b-deb3-47f1-90b4-9cecfdc695a1" />
+@endsection
+
 @section('styles')
 <style>
   /* ─── Global Styling variables for this page ─── */
