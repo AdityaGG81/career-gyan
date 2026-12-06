@@ -961,6 +961,9 @@
 
   .timeline-content {
     width: 44%;
+    display: block;
+    text-decoration: none;
+    color: inherit;
     background: #ffffff;
     border: 1.5px solid var(--border);
     border-radius: var(--radius-xl);
@@ -974,6 +977,8 @@
     transform: translateY(-8px) scale(1.04);
     box-shadow: 0 20px 35px rgba(26, 86, 219, 0.12);
     border-color: var(--brand);
+    text-decoration: none;
+    color: inherit;
   }
 
   .timeline-content h3 {
@@ -995,6 +1000,21 @@
     font-size: 14.5px;
     color: var(--text-2);
     line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  .timeline-step-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--brand);
+    transition: gap 0.25s ease;
+  }
+
+  .timeline-content:hover .timeline-step-cta {
+    gap: 10px;
   }
 
   /* The center node circle */
@@ -1011,6 +1031,7 @@
     font-weight: 800;
     font-size: 18px;
     color: var(--brand);
+    text-decoration: none;
     box-shadow: 0 4px 12px rgba(26, 86, 219, 0.2);
     z-index: 3;
     transition: all 0.3s ease;
@@ -6098,51 +6119,56 @@
 
       <!-- Step 1 -->
       <div class="timeline-item">
-        <div class="timeline-content">
+        <a href="{{ route('quick-test.start') }}" class="timeline-content">
           <h3><i class="fa-solid fa-list-check"></i> 1. Take a Quick Test</h3>
           <p>Answer scientifically-formulated, interest-mapping questions to understand your dominant skill sets and personality profile.</p>
-        </div>
-        <div class="timeline-node">1</div>
+          <span class="timeline-step-cta">Take Quick Test <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="{{ route('quick-test.start') }}" class="timeline-node" aria-label="Step 1: Take a Quick Test">1</a>
         <div class="timeline-spacer"></div>
       </div>
 
       <!-- Step 2 -->
       <div class="timeline-item">
-        <div class="timeline-content">
+        <a href="{{ route('student-analysis.create') }}" class="timeline-content">
           <h3><i class="fa-solid fa-wand-magic-sparkles"></i> 2. Get AI Recommendations</h3>
           <p>Receive personalized career suggestions automatically matches to your streams, qualifications, and quiz outputs.</p>
-        </div>
-        <div class="timeline-node">2</div>
+          <span class="timeline-step-cta">Get Recommendations <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="{{ route('student-analysis.create') }}" class="timeline-node" aria-label="Step 2: Get AI Recommendations">2</a>
         <div class="timeline-spacer"></div>
       </div>
 
       <!-- Step 3 -->
       <div class="timeline-item">
-        <div class="timeline-content">
+        <a href="{{ route('explore.index') }}" class="timeline-content">
           <h3><i class="fa-solid fa-route"></i> 3. Explore Roadmaps</h3>
           <p>Review step-by-step career path guides outlining exam preparation, colleges, required degrees, salaries, and future growth.</p>
-        </div>
-        <div class="timeline-node">3</div>
+          <span class="timeline-step-cta">Explore Roadmaps <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="{{ route('explore.index') }}" class="timeline-node" aria-label="Step 3: Explore Roadmaps">3</a>
         <div class="timeline-spacer"></div>
       </div>
 
       <!-- Step 4 -->
       <div class="timeline-item">
-        <div class="timeline-content">
+        <a href="{{ route('indian-colleges.index') }}" class="timeline-content">
           <h3><i class="fa-solid fa-building-columns"></i> 4. Find Top Colleges</h3>
           <p>Discover government and private institutes matching your selected fields. Filter by stream, state, and location details.</p>
-        </div>
-        <div class="timeline-node">4</div>
+          <span class="timeline-step-cta">Find Colleges <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="{{ route('indian-colleges.index') }}" class="timeline-node" aria-label="Step 4: Find Top Colleges">4</a>
         <div class="timeline-spacer"></div>
       </div>
 
       <!-- Step 5 -->
       <div class="timeline-item">
-        <div class="timeline-content">
+        <a href="{{ route('explore.competitive-exams') }}" class="timeline-content">
           <h3><i class="fa-solid fa-rocket"></i> 5. Build Your Future</h3>
           <p>Launch your preparation with a clear set of milestones, recommended entrance exams, and actionable next steps.</p>
-        </div>
-        <div class="timeline-node">5</div>
+          <span class="timeline-step-cta">Explore Exams & Next Steps <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+        <a href="{{ route('explore.competitive-exams') }}" class="timeline-node" aria-label="Step 5: Build Your Future">5</a>
         <div class="timeline-spacer"></div>
       </div>
     </div>

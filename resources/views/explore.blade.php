@@ -592,6 +592,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
     position: relative;
     z-index: 2;
     box-shadow: var(--shadow-sm);
@@ -601,7 +605,32 @@
   .timeline-card-lite:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-md);
-    border-color: var(--card-hover-border);
+    border-color: var(--brand);
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .timeline-card-lite p {
+    font-size: 13px;
+    color: var(--text-2);
+    line-height: 1.5;
+    margin-bottom: 14px;
+    flex: 1;
+  }
+
+  .timeline-card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--brand);
+    margin-top: auto;
+    transition: gap 0.2s ease;
+  }
+
+  .timeline-card-lite:hover .timeline-card-cta {
+    gap: 8px;
   }
 
   .timeline-card-node {
@@ -2210,39 +2239,44 @@
       <div class="timeline-connecting-line"></div>
       
       <!-- Card 1 -->
-      <div class="timeline-card-lite">
+      <a href="{{ route('quick-test.start') }}" class="timeline-card-lite">
         <div class="timeline-card-node">1</div>
         <h4>Take Free Test</h4>
         <p>Assess aptitudes, interests, and personalities scientifically.</p>
-      </div>
+        <span class="timeline-card-cta">Take Quick Test <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
       <!-- Card 2 -->
-      <div class="timeline-card-lite">
+      <a href="{{ route('student-analysis.create') }}" class="timeline-card-lite">
         <div class="timeline-card-node">2</div>
         <h4>Get Matches</h4>
         <p>Get personalized recommendations based on quiz scores.</p>
-      </div>
+        <span class="timeline-card-cta">Get Recommendations <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
       <!-- Card 3 -->
-      <div class="timeline-card-lite">
+      <a href="#careersGrid" class="timeline-card-lite">
         <div class="timeline-card-node">3</div>
         <h4>Explore Paths</h4>
         <p>Review salaries, roles, required skills, and growth rates.</p>
-      </div>
+        <span class="timeline-card-cta">Explore Paths <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
       <!-- Card 4 -->
-      <div class="timeline-card-lite">
+      <a href="{{ route('indian-colleges.index') }}" class="timeline-card-lite">
         <div class="timeline-card-node">4</div>
         <h4>Find Colleges</h4>
         <p>Search institutions by location, stream, and entry criteria.</p>
-      </div>
+        <span class="timeline-card-cta">Find Colleges <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
 
       <!-- Card 5 -->
-      <div class="timeline-card-lite">
+      <a href="{{ route('jobs.index') }}" class="timeline-card-lite">
         <div class="timeline-card-node">5</div>
         <h4>Build Career</h4>
         <p>Establish exact study milestones and enter the job market.</p>
-      </div>
+        <span class="timeline-card-cta">Explore Jobs <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
     </div>
   </div>
 </section>
